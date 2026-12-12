@@ -1,0 +1,20 @@
+name: qm40
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - rdkit
+  - jupyter
+  - ipykernel
+  - pyarrow
+  - pip:
+      - torch
+      - transformers
+      - xgboost

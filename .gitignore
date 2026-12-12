@@ -1,0 +1,47 @@
+# Dataset (too large for GitHub)
+QM40 dataset/
+
+# Computed feature caches
+featurization/rdkit.csv
+featurization/maccs.csv
+featurization/char_ngrams.csv
+featurization/chemberta.csv
+rdkit_descriptors.npz
+
+# LaTeX report source
+report/report.tex
+report/references.bib
+report/*.aux
+report/*.log
+report/*.bbl
+report/*.blg
+report/*.out
+report/*.synctex.gz
+
+# Standalone analysis / scratch scripts
+correlation_analysis.py
+xyz_structure_analysis.py
+aromatic_ring_analysis.py
+rdkit_baseline.py
+train_evaluate.py
+plot_mae.py
+results_table.csv
+rdkit_results.json
+scaffold_split.ipynb
+test_rdkit.ipynb
+
+# Docs
+*.docx
+PROJECT_MAP.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
