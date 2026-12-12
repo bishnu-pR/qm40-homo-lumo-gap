@@ -1,11 +1,8 @@
 # Dataset (too large for GitHub)
-QM40 dataset/
+QM40 dataset/*.csv
 
 # Computed feature caches
-featurization/rdkit.csv
-featurization/maccs.csv
-featurization/char_ngrams.csv
-featurization/chemberta.csv
+
 rdkit_descriptors.npz
 
 # LaTeX report source
