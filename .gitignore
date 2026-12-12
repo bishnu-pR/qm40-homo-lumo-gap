@@ -1,6 +1,11 @@
 # Dataset (too large for GitHub)
-QM40_dataset/*.csv
+QM40_dataset/QM40_bond.csv
+QM40_dataset/QM40_bond.csv
+
+
+
 # Computed feature caches
+
 
 rdkit_descriptors.npz
 
