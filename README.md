@@ -51,7 +51,10 @@ The QM40 dataset (`QM40_main.csv`) must be placed in a `QM40_dataset/` folder at
 
 Feature caches (RDKit, MACCS, n-grams) are computed automatically on first run and saved to `featurization/`. ChemBERTa embeddings require a GPU — use `chemberta_colab.ipynb` on Google Colab and download the resulting `chemberta.csv` to `featurization/`. 
 
-All csv file exist in `featurization/` right now.   
+## Notes 
+- Featurization *csv* files are too big to upload on this repo. I can provide the chemberta.csv upon request.
+- The Programm requires a lot of memory to process the huge dataset.
+- With XGboost one can face issue running it on Mac. Jupyter process on MacOS has comptibility issue with XGboost. `os.environ["OMP_NUM_THREADS"] = "1"` solves that. 
 
 ## Citation
 
