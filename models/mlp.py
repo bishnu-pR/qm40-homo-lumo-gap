@@ -43,7 +43,8 @@ class MLP(nn.Module):
         self.to(device)
         X = torch.tensor(X_train, dtype=torch.float32)
         y = torch.tensor(y_train, dtype=torch.float32)
-        loader = DataLoader(TensorDataset(X, y), batch_size=batch_size, shuffle=True)
+        loader = DataLoader(TensorDataset(X, y), batch_size=batch_size, shuffle=True,
+                            num_workers=0, persistent_workers=False)
 
         optimiser = torch.optim.Adam(self.parameters(), lr=lr)
         criterion = nn.MSELoss()
