@@ -48,7 +48,9 @@ jupyter notebook main.ipynb
 
 The QM40 dataset (`QM40_main.csv`) must be placed in a `QM40 dataset/` folder at the project root. Download from the [QM40 Figshare repository](https://doi.org/10.6084/m9.figshare.25993060).
 
-Feature caches (RDKit, MACCS, n-grams) are computed automatically on first run and saved to `featurization/`. ChemBERTa embeddings require a GPU — use `chemberta_colab.ipynb` on Google Colab and download the resulting `chemberta.csv` to `featurization/`.
+Feature caches (RDKit, MACCS, n-grams) are computed automatically on first run and saved to `featurization/`. ChemBERTa embeddings require a GPU — use `chemberta_colab.ipynb` on Google Colab and download the resulting `chemberta.csv` to `featurization/`. 
+
+All csv file exist in `featurization/` right now.   
 
 ## Citation
 
