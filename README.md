@@ -1,6 +1,6 @@
 # QM40 HOMO–LUMO Gap Prediction
 
-Systematic comparison of five molecular featurizations and three model families for predicting the HOMO–LUMO gap on the [QM40 dataset](https://www.nature.com/articles/s41597-024-04172-z) of 162,954 drug-like molecules.
+Systematic comparison of five molecular featurizations and three model families for predicting the HOMO–LUMO gap on the [QM40 dataset](https://www.nature.com/articles/s41597-024-04206-y) of 162,954 drug-like molecules.
 
 ## Results
 
