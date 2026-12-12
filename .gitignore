@@ -1,6 +1,6 @@
 # Dataset (too large for GitHub)
-QM40 dataset/*.csv
-
+QM40_dataset/QM40_bond.csv
+QM40_dataset/QM40_bond.csv
 # Computed feature caches
 
 rdkit_descriptors.npz
@@ -21,7 +21,6 @@ xyz_structure_analysis.py
 aromatic_ring_analysis.py
 rdkit_baseline.py
 train_evaluate.py
-plot_mae.py
 results_table.csv
 rdkit_results.json
 scaffold_split.ipynb
